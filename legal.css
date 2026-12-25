@@ -1,0 +1,6 @@
+/* style.css(공개 사이트와 같은 파일) 뒤에 읽는다. 계정·온라인 기능 문서에만 필요한 모양 */
+.nav { color: var(--muted); font-size: .9rem; margin: 0 0 28px; }
+.scroll { overflow-x: auto; margin: 12px 0; }
+table { border-collapse: collapse; width: 100%; min-width: 640px; font-size: .9rem; line-height: 1.6; }
+th, td { border: 1px solid color-mix(in srgb, var(--muted) 35%, transparent); padding: 8px 10px; text-align: left; vertical-align: top; }
+a { overflow-wrap: anywhere; }
