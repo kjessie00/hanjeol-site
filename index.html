@@ -25,6 +25,8 @@
 <script>
 (function (d) {
   d.classList.add('js');
+  // 안내 주소로 바로 들어오면 처음부터 밝은 머리줄로 시작한다(아이폰 상태 표시줄 색이 여기에 맞춰진다)
+  if (/^#(premium|account|en|krv|faq|contact)$/.test(location.hash)) d.classList.add('on-paper');
   // landing.js가 오지 않거나 중간에 멈추면 3D 자리를 걷고 글로 된 화면을 보여 준다
   var plain = function () { if (!window.hanjeolReady) d.classList.remove('js', 'is-3d', 'lit'); };
   addEventListener('error', plain, true);
@@ -40,7 +42,7 @@
   } catch (e) {}
 })(document.documentElement);
 </script>
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","name":"한절","alternateName":"HANJEOL","url":"https://hanjeol.com/","inLanguage":"ko"},{"@type":"MobileApplication","name":"한절","alternateName":"HANJEOL","description":"한 화면에 한 절. 넘기기만 하면 성경을 읽는 앱, 한절. 광고와 가입 없이, 인터넷 없이 읽을 수 있어요. iPhone과 Android에서 무료로 받으세요.","url":"https://hanjeol.com/","applicationCategory":"ReferenceApplication","operatingSystem":"iOS 16.4+, Android","installUrl":["https://apps.apple.com/kr/app/id6845929422","https://play.google.com/store/apps/details?id=com.kurios.hanjeol"],"sameAs":["https://apps.apple.com/kr/app/id6845929422","https://play.google.com/store/apps/details?id=com.kurios.hanjeol"],"image":"https://hanjeol.com/assets/og.jpg","inLanguage":["ko","en"],"offers":{"@type":"Offer","price":"0","priceCurrency":"KRW"},"author":{"@type":"Person","name":"김봉현"}},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"무료인가요?","acceptedAnswer":{"@type":"Answer","text":"네. 지금 스토어에 있는 한절은 모든 기능을 무료로 쓸 수 있고 광고가 없습니다. 유료 구독은 준비하고 있으며, 시작하면 아래 프리미엄 안내가 적용됩니다. 무료 체험과 말씀 듣기도 다음 버전부터 쓸 수 있습니다."}},{"@type":"Question","name":"어떤 기기에서 쓸 수 있나요?","acceptedAnswer":{"@type":"Answer","text":"iOS 16.4 이상 iPhone과 Android 휴대폰에서 쓸 수 있습니다. 앱 화면은 한국어와 영어를 지원합니다."}},{"@type":"Question","name":"어떤 역본이 들어 있나요?","acceptedAnswer":{"@type":"Answer","text":"개역한글(1961), World English Bible, King James Version입니다. 개역한글 본문은 공개된 디지털본을 대조해 만든 판으로, 일부 표기·띄어쓰기가 1961년 인쇄본과 다를 수 있습니다. 오류를 알려 주시면 고칩니다."}},{"@type":"Question","name":"기록이 사라졌어요.","acceptedAnswer":{"@type":"Answer","text":"읽기 기록과 노트는 기기 안에만 저장됩니다. 앱을 지웠다 다시 깔면 기록이 없어지며, 기기 백업에서 복원한 경우에만 돌아옵니다."}},{"@type":"Question","name":"알림이 오지 않아요.","acceptedAnswer":{"@type":"Answer","text":"앱 설정에서 “아침 한 절 알림”을 켜고, 기기 설정 → 알림 → 한절에서 알림이 허용되어 있는지 확인해 주세요. 말씀 알림은 아침과 그날 읽지 않은 경우 저녁 9시에 옵니다. 체험 종료 알림은 별도로 선택할 수 있습니다."}},{"@type":"Question","name":"글씨가 작아요.","acceptedAnswer":{"@type":"Answer","text":"설정 → 글자 크기, 또는 “큰 글씨 모드”를 켜 주세요."}},{"@type":"Question","name":"AI가 성경 본문을 만들거나 바꾸나요?","acceptedAnswer":{"@type":"Answer","text":"아니요. 본문은 앱 안에 든 공개 판본만 보여 줍니다."}},{"@type":"Question","name":"말씀을 소리로 들으려면 어떻게 하나요?","acceptedAnswer":{"@type":"Answer","text":"한절 1.2부터 홈의 ‘말씀 듣기’에서 구절을 골라 ‘한 절 듣기’를 누르세요. 개역한글은 시편 23편과 117편, 요한복음 3장에 한국어 낭독이 있습니다. KJV와 WEB은 시편 23편과 117편, 요한복음 3장 16절을 영어로 들을 수 있습니다. 이 구절에는 미리 제작한 AI 낭독이 들어 있어 인터넷 없이 기본 속도와 느린 속도로 들을 수 있습니다. 같은 장에서 이어 들을 수 있는 마지막 절이 버튼에 표시됩니다."}}]}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","name":"한절","alternateName":"HANJEOL","url":"https://hanjeol.com/","inLanguage":"ko"},{"@type":"MobileApplication","name":"한절","alternateName":"HANJEOL","description":"한 화면에 한 절. 넘기기만 하면 성경을 읽는 앱, 한절. 광고와 가입 없이, 인터넷 없이 읽을 수 있어요. iPhone과 Android에서 무료로 받으세요.","url":"https://hanjeol.com/","applicationCategory":"ReferenceApplication","operatingSystem":"iOS 16.4+, Android","installUrl":["https://apps.apple.com/kr/app/id6845929422","https://play.google.com/store/apps/details?id=com.kurios.hanjeol"],"sameAs":["https://apps.apple.com/kr/app/id6845929422","https://play.google.com/store/apps/details?id=com.kurios.hanjeol"],"image":"https://hanjeol.com/assets/og.jpg","inLanguage":["ko","en"],"offers":{"@type":"Offer","price":"0","priceCurrency":"KRW"},"author":{"@type":"Person","name":"김봉현"}},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"무료인가요?","acceptedAnswer":{"@type":"Answer","text":"네. 지금 스토어에 있는 한절은 모든 기능을 무료로 쓸 수 있고 광고가 없습니다. 유료 구독은 준비하고 있으며, 시작하면 아래 프리미엄 안내가 적용됩니다. 무료 체험과 말씀 듣기도 다음 버전부터 쓸 수 있습니다."}},{"@type":"Question","name":"어떤 기기에서 쓸 수 있나요?","acceptedAnswer":{"@type":"Answer","text":"iOS 16.4 이상 iPhone과 Android 휴대폰에서 쓸 수 있습니다. 앱 화면은 한국어와 영어를 지원합니다."}},{"@type":"Question","name":"개역한글 본문은 어디에서 왔나요?","acceptedAnswer":{"@type":"Answer","text":"개역한글 본문은 공개된 두 디지털본(위키문헌, eBible.org)을 대조해 만든 임시본입니다. 일부 표기·띄어쓰기가 1961년 인쇄본과 다를 수 있으며, 확정본으로 교체할 예정입니다. 오류를 발견하시면 알려 주세요."}},{"@type":"Question","name":"어떤 역본이 들어 있나요?","acceptedAnswer":{"@type":"Answer","text":"개역한글(1961), World English Bible, King James Version입니다. 개역한글 본문은 공개된 디지털본을 대조해 만든 판으로, 일부 표기·띄어쓰기가 1961년 인쇄본과 다를 수 있습니다. 오류를 알려 주시면 고칩니다."}},{"@type":"Question","name":"기록이 사라졌어요.","acceptedAnswer":{"@type":"Answer","text":"읽기 기록과 노트는 기기 안에만 저장됩니다. 앱을 지웠다 다시 깔면 기록이 없어지며, 기기 백업에서 복원한 경우에만 돌아옵니다."}},{"@type":"Question","name":"알림이 오지 않아요.","acceptedAnswer":{"@type":"Answer","text":"앱 설정에서 “아침 한 절 알림”을 켜고, 기기 설정 → 알림 → 한절에서 알림이 허용되어 있는지 확인해 주세요. 말씀 알림은 아침과 그날 읽지 않은 경우 저녁 9시에 옵니다. 체험 종료 알림은 별도로 선택할 수 있습니다."}},{"@type":"Question","name":"글씨가 작아요.","acceptedAnswer":{"@type":"Answer","text":"설정 → 글자 크기, 또는 “큰 글씨 모드”를 켜 주세요."}},{"@type":"Question","name":"AI가 성경 본문을 만들거나 바꾸나요?","acceptedAnswer":{"@type":"Answer","text":"아니요. 본문은 앱 안에 든 공개 판본만 보여 줍니다."}},{"@type":"Question","name":"말씀을 소리로 들으려면 어떻게 하나요?","acceptedAnswer":{"@type":"Answer","text":"한절 1.2부터 홈의 ‘말씀 듣기’에서 구절을 골라 ‘한 절 듣기’를 누르세요. 개역한글은 시편 23편과 117편, 요한복음 3장에 한국어 낭독이 있습니다. KJV와 WEB은 시편 23편과 117편, 요한복음 3장 16절을 영어로 들을 수 있습니다. 이 구절에는 미리 제작한 AI 낭독이 들어 있어 인터넷 없이 기본 속도와 느린 속도로 들을 수 있습니다. 같은 장에서 이어 들을 수 있는 마지막 절이 버튼에 표시됩니다."}}]}]}</script>
 </head>
 <body>
 <a class="skip" href="#about">본문으로 건너뛰기</a>
@@ -48,130 +50,149 @@
 <header class="top" id="topbar">
   <a class="wordmark" href="#stage" aria-label="한절 처음으로"><i class="mark" aria-hidden="true"></i>한절</a>
   <nav aria-label="페이지 안">
-    <a href="#about">기능</a>
+    <a href="#read">기능</a>
     <a href="#screens">화면</a>
     <a href="#faq">질문</a>
   </nav>
-  <a class="get" href="#get">앱 받기</a>
+  <a class="jump" href="#about">소개 보기</a>
+  <a class="get" id="getapp" href="#get">앱 받기</a>
 </header>
 
 <main>
 <section class="stage" id="stage" aria-label="한절 소개">
   <div class="pin">
-    <div class="still" aria-hidden="true"><i class="bar"></i><i class="leaf"><span>여호와는 나의 목자시니 내가 부족함이 없으리로다</span><small>시편 23:1</small></i></div>
+    <div class="still" aria-hidden="true"><i class="leaf"><span>여호와는 나의 목자시니 내가 부족함이 없으리로다</span><small>시편 23:1</small></i></div>
     <canvas id="scene" aria-hidden="true"></canvas>
     <div class="hero" id="hero">
       <h1>한 화면에 한&nbsp;절</h1>
-      <p>한절은 넘기기만 하면 성경을 읽는 앱입니다. 광고와 가입 없이, 인터넷 없이 읽을 수 있어요.</p>
+      <p>넘기기만 하면 성경을 읽는 앱, 한절. 어디서부터 읽을지 막막했다면 한 절부터 시작해 보세요.</p>
+      <ul class="facts"><li>무료</li><li>광고 없음</li><li>가입 없음</li><li>인터넷 없이 읽기</li></ul>
       <ul class="stores"><li class="ios"><a href="https://apps.apple.com/kr/app/id6845929422">App Store에서 받기</a></li><li class="play"><a href="https://play.google.com/store/apps/details?id=com.kurios.hanjeol">Google Play에서 받기</a></li></ul>
-      <p class="cue"><span class="only-3d">아래로 넘겨 시편 23편을 읽어 보세요.</span> <a href="#about">앱 소개로 건너뛰기</a></p>
+      <p class="cue"><span class="only-3d">화면을 위로 밀어 <span class="roomy">시편 23편을</span><span class="tight">한 절씩</span> 읽어 보세요.</span><span class="no-3d">아래에서 시편 23편을 읽어 보세요.</span></p>
     </div>
-    <div class="rail" id="rail" aria-hidden="true"><b>1</b><i><u></u></i></div>
+    <p class="count" id="count"><span aria-hidden="true"><b>1</b> / 3</span><button type="button" data-open="reader">글로 읽기</button></p>
   </div>
-  <div class="psalm">
+  <div class="psalm" id="psalm">
     <h2>시편 23편</h2>
     <ol>
       <li>여호와는 나의 목자시니 내가 부족함이 없으리로다<small>시편 23:1</small></li>
       <li>그가 나를 푸른 초장에 누이시며 쉴만한 물 가으로 인도하시는도다<small>시편 23:2</small></li>
       <li>내 영혼을 소생시키시고 자기 이름을 위하여 의의 길로 인도하시는도다<small>시편 23:3</small></li>
+    </ol>
+    <details><summary>4절부터 이어 읽기</summary>
+    <ol start="4">
       <li>내가 사망의 음침한 골짜기로 다닐지라도 해를 두려워하지 않을 것은 주께서 나와 함께 하심이라 주의 지팡이와 막대기가 나를 안위하시나이다<small>시편 23:4</small></li>
       <li>주께서 내 원수의 목전에서 내게 상을 베푸시고 기름으로 내 머리에 바르셨으니 내 잔이 넘치나이다<small>시편 23:5</small></li>
       <li>나의 평생에 선하심과 인자하심이 정녕 나를 따르리니 내가 여호와의 집에 영원히 거하리로다<small>시편 23:6</small></li>
-    </ol>
+    </ol></details>
+  </div>
+  <i class="mark-about" id="about"></i>
+  <div class="intro" id="intro">
+    <div class="copy">
+      <h2>한 절씩, 어느새 한&nbsp;편</h2>
+      <p>종이를 넘기듯 휴대폰에서 읽습니다. 내일은 읽던 자리에서 이어 가세요.</p>
+      <ul class="stores"><li class="ios"><a href="https://apps.apple.com/kr/app/id6845929422">App Store에서 받기</a></li><li class="play"><a href="https://play.google.com/store/apps/details?id=com.kurios.hanjeol">Google Play에서 받기</a></li></ul>
+      <p class="more"><button type="button" class="only-js" data-open="reader">시편 23편 끝까지 읽기</button> <a href="#krv">개역한글 본문 안내</a></p>
+    </div>
+    <img class="no-3d" src="assets/psalm.webp" width="1024" height="2225" loading="lazy" decoding="async" alt="한절의 성경 화면. 시편 23편 3절 한 절만 보인다">
   </div>
 </section>
 
-<section class="done wrap" id="about">
-  <h2 class="when-read">시편 23편을 다&nbsp;읽으셨어요</h2>
-  <h2 class="not-read">한 번 넘기면 한&nbsp;절</h2>
-  <p class="lead"><span class="when-read">방금처럼 한 절씩 넘기다 보면 성경 66권을 읽게 됩니다.</span><span class="not-read">한절은 성경 66권을 처음부터 끝까지 한 절씩 넘기며 읽는 앱입니다.</span></p>
-  <ul class="stores"><li class="ios"><a href="https://apps.apple.com/kr/app/id6845929422">App Store에서 받기</a></li><li class="play"><a href="https://play.google.com/store/apps/details?id=com.kurios.hanjeol">Google Play에서 받기</a></li></ul>
-</section>
-
-<section class="read wrap">
+<section class="group wrap" id="read">
   <div class="words">
-    <h2>읽던 곳에서 이어집니다</h2>
-    <p>위로 넘기면 다음 절, 장이 끝나면 다음 장입니다. 어디까지 읽었는지는 앱이 기억합니다.</p>
+    <h2>읽던 자리에서 다시&nbsp;시작하세요</h2>
+    <p class="lead">앱을 열면 ‘이어 읽기’가 기다립니다. 장이 끝나면 다음 장으로 이어지고, 어디까지 읽었는지는 앱이 기억합니다.</p>
+  </div>
+  <figure class="phone"><img src="assets/home.webp" width="780" height="1695" loading="lazy" decoding="async" alt="홈 화면. 연속 기록, 오늘의 말씀, 이어 읽기 단추가 있다"></figure>
+  <div class="rest-words">
     <dl class="plain">
       <dt>읽던 곳으로</dt><dd>검색이나 알림으로 다른 말씀을 보고 와도 한 번 누르면 돌아옵니다.</dd>
       <dt>자동 넘김</dt><dd>절 길이에 맞춰 알아서 넘어갑니다. 속도는 세 단계예요.</dd>
-      <dt>좋아요와 책갈피</dt><dd>두 번 탭하면 좋아요. 다시 볼 말씀은 책갈피로 모아 둡니다.</dd>
+      <dt>빠른 찾기</dt><dd>“요 3:16”처럼 장절로, “ㄹ 8 28”처럼 초성으로, 기억나는 단어로 찾습니다.</dd>
     </dl>
   </div>
-  <figure class="phone"><img src="assets/read.webp" width="780" height="1695" loading="lazy" decoding="async" alt="한절의 성경 화면. 요한복음 1장 1절이 화면 가운데 한 절만 보인다"></figure>
-</section>
-
-<section class="tools wrap">
-  <div class="words">
-    <h2>한 절에 오래 머물고&nbsp;싶을&nbsp;때</h2>
-    <p>절을 길게 누르면 말씀 도구가 열립니다. 같은 절을 다른 번역으로 견주어 보세요.</p>
-  </div>
-  <div class="compare" id="compare">
-    <div class="seg" role="group" aria-label="번역 고르기">
-      <button type="button" aria-pressed="true">개역한글</button>
-      <button type="button" aria-pressed="false">WEB</button>
-      <button type="button" aria-pressed="false">KJV</button>
-    </div>
-    <div class="stack" aria-live="polite">
-      <div class="t on" lang="ko"><h3>개역한글</h3><p>하나님이 세상을 이처럼 사랑하사 독생자를 주셨으니 이는 저를 믿는 자마다 멸망치 않고 영생을 얻게 하려 하심이니라</p></div>
-      <div class="t" lang="en"><h3>World English Bible</h3><p>For God so loved the world, that he gave his only born Son, that whoever believes in him should not perish, but have eternal life.</p></div>
-      <div class="t" lang="en"><h3>King James Version</h3><p>For God so loved the world, that he gave his only begotten Son, that whosoever believeth in him should not perish, but have everlasting life.</p></div>
-    </div>
-    <p class="ref">요한복음 3:16</p>
-  </div>
-  <dl class="plain cols">
-    <div><dt>원어 보기</dt><dd>KJV 스트롱 번호로 히브리어·헬라어 단어를 보고, 같은 단어가 쓰인 다른 구절까지 찾아갑니다.</dd></div>
-    <div><dt>연결 구절</dt><dd>신약이 인용한 구약 말씀을 찾아 두 구절을 서로 이어 줍니다.</dd></div>
-    <div><dt>노트</dt><dd>설교 메모와 기도 제목을 절마다 적고, 모아서 내보냅니다.</dd></div>
-  </dl>
 </section>
 
 <section class="topics" id="topics">
   <div class="wrap">
-    <h2>지금 마음에 맞는 말씀</h2>
-    <p>열네 가지 가운데 하나를 고르면 어울리는 말씀을 이어서 보여 드려요.<span class="only-js"> 여기서도 한 절씩 골라 보세요.</span></p>
+    <h2>오늘은 어떤 마음이세요?</h2>
+    <p class="only-js">마음을 하나 골라 보세요. 앱에서는 어울리는 말씀이 한 절씩 이어집니다.</p>
     <div class="picker">
-      <div class="chips" role="group" aria-label="마음과 상황 고르기">
+      <div class="chips" id="chips" role="group" aria-label="마음과 상황 고르기">
         <button type="button" aria-pressed="true">불안할 때</button>
         <button type="button" aria-pressed="false">지칠 때</button>
         <button type="button" aria-pressed="false">두려울 때</button>
         <button type="button" aria-pressed="false">외로울 때</button>
         <button type="button" aria-pressed="false">결정 앞에서</button>
         <button type="button" aria-pressed="false">슬플 때</button>
-        <button type="button" aria-pressed="false">용서가 필요할 때</button>
-        <button type="button" aria-pressed="false">감사할 때</button>
-        <button type="button" aria-pressed="false">힘이 필요할 때</button>
-        <button type="button" aria-pressed="false">사랑</button>
-        <button type="button" aria-pressed="false">소망</button>
-        <button type="button" aria-pressed="false">평안</button>
-        <button type="button" aria-pressed="false">하루를 시작하며</button>
-        <button type="button" aria-pressed="false">잠들기 전</button>
+        <button type="button" class="late" aria-pressed="false">용서가 필요할 때</button>
+        <button type="button" class="late" aria-pressed="false">감사할 때</button>
+        <button type="button" class="late" aria-pressed="false">힘이 필요할 때</button>
+        <button type="button" class="late" aria-pressed="false">사랑</button>
+        <button type="button" class="late" aria-pressed="false">소망</button>
+        <button type="button" class="late" aria-pressed="false">평안</button>
+        <button type="button" class="late" aria-pressed="false">하루를 시작하며</button>
+        <button type="button" class="late" aria-pressed="false">잠들기 전</button>
+        <button type="button" class="rest" id="rest" aria-expanded="false">다른 마음 8가지</button>
       </div>
-      <blockquote class="verse" id="topicverse" aria-live="polite"><p>너희 염려를 다 주께 맡겨 버리라 이는 저가 너희를 권고하심이니라</p><cite>베드로전서 5:7</cite></blockquote>
+      <div class="result">
+        <blockquote class="verse" id="topicverse" aria-live="polite"><p>너희 염려를 다 주께 맡겨 버리라 이는 저가 너희를 권고하심이니라</p><cite>베드로전서 5:7</cite></blockquote>
+        <button type="button" class="next only-js" id="next">다음 말씀</button>
+      </div>
     </div>
   </div>
 </section>
 
-<section class="screens" id="screens">
-  <div class="wrap"><h2>실제 화면</h2></div>
-  <div class="strip" tabindex="0" role="region" aria-label="앱 화면 사진, 옆으로 넘겨 보기">
-    <figure><img src="assets/home.webp" width="780" height="1695" loading="lazy" decoding="async" alt="홈 화면. 연속 기록, 오늘의 말씀, 이어 읽기 단추가 있다"><figcaption><b>홈</b>오늘의 말씀과 이어 읽기</figcaption></figure>
-    <figure><img src="assets/discover.webp" width="780" height="1695" loading="lazy" decoding="async" alt="발견 화면. 고민별 말씀 열네 가지와 읽기 플랜 목록이 있다"><figcaption><b>발견</b>고민별 말씀과 읽기 플랜</figcaption></figure>
-    <figure><img src="assets/study.webp" width="780" height="1695" loading="lazy" decoding="async" alt="말씀 도구 화면. 요한복음 3장 16절의 번역 비교와 원어 단어가 있다"><figcaption><b>말씀 도구</b>번역 비교와 원어</figcaption></figure>
-    <figure><img src="assets/large.webp" width="780" height="1695" loading="lazy" decoding="async" alt="큰 글씨 모드의 성경 화면. 본문과 단추가 크게 보인다"><figcaption><b>큰 글씨 모드</b>본문은 크게, 대비는 높게</figcaption></figure>
-    <figure><img src="assets/share.webp" width="780" height="1695" loading="lazy" decoding="async" alt="말씀 카드 화면. 남색 바탕에 금색 글씨로 요한복음 3장 16절이 적혀 있다"><figcaption><b>말씀 카드</b>마음에 남은 구절을 이미지로</figcaption></figure>
+<section class="group flip wrap" id="tools">
+  <div class="words">
+    <h2>마음에 남은 한 절을 더&nbsp;깊이</h2>
+    <p class="lead">절을 길게 누르면 말씀 도구가 열립니다.<span class="only-js"> 번역을 눌러 같은 말씀을 견주어 보세요.</span></p>
+    <div class="compare" id="compare">
+      <div class="seg" role="group" aria-label="번역 고르기">
+      <button type="button" aria-pressed="true">개역한글</button>
+      <button type="button" aria-pressed="false">WEB</button>
+      <button type="button" aria-pressed="false">KJV</button>
+      </div>
+    <div class="stack" aria-live="polite">
+      <div class="t on" lang="ko"><h3>개역한글</h3><p>하나님이 세상을 이처럼 사랑하사 독생자를 주셨으니 이는 저를 믿는 자마다 멸망치 않고 영생을 얻게 하려 하심이니라</p></div>
+      <div class="t" lang="en"><h3>World English Bible</h3><p>For God so loved the world, that he gave his only born Son, that whoever believes in him should not perish, but have eternal life.</p></div>
+      <div class="t" lang="en"><h3>King James Version</h3><p>For God so loved the world, that he gave his only begotten Son, that whosoever believeth in him should not perish, but have everlasting life.</p></div>
+    </div>
+      <p class="ref">요한복음 3:16</p>
+    </div>
+  </div>
+  <figure class="phone"><img src="assets/study.webp" width="780" height="1695" loading="lazy" decoding="async" alt="말씀 도구 화면. 요한복음 3장 16절의 번역 비교와 원어 단어가 있다"></figure>
+  <div class="rest-words">
+    <dl class="plain">
+      <dt>원어 보기</dt><dd>이 절의 히브리어·헬라어 단어와, 같은 단어가 쓰인 다른 구절을 찾아갑니다.</dd>
+      <dt>연결 구절</dt><dd>신약이 인용한 구약 말씀을 찾아 두 구절을 서로 이어 줍니다.</dd>
+      <dt>노트</dt><dd>설교 메모와 기도 제목을 절마다 적고, 모아서 내보냅니다.</dd>
+    </dl>
   </div>
 </section>
 
-<section class="daily wrap">
-  <h2>하루 한 절이면 충분해요</h2>
-  <dl class="rows">
-    <div><dt>쉬어도 이어지는 기록</dt><dd>주마다 하루는 쉬어도 연속 기록이 끊기지 않습니다.</dd></div>
-    <div><dt>읽기 플랜 8가지</dt><dd>요한복음 21일, 잠언 31일부터 신약 90일, 성경 1년 통독까지. 날마다 읽을 분량을 알려 드려요.</dd></div>
-    <div><dt>위젯</dt><dd>앱을 열지 않아도 홈 화면에서 새 말씀을 만납니다. iPhone은 잠금 화면에도 둘 수 있어요.</dd></div>
-    <div><dt>빠른 찾기</dt><dd>“요 3:16”처럼 장절로, “ㄹ 8 28”처럼 초성으로, 기억나는 단어로 찾습니다.</dd></div>
-    <div><dt>내 기기에만</dt><dd>좋아요, 노트, 읽은 기록은 휴대폰 안에만 저장됩니다. 본문도 앱 안에 들어 있어 비행기에서도 읽을 수 있어요.</dd></div>
-  </dl>
+<section class="habit" id="screens">
+  <div class="wrap">
+    <h2>바쁜 날에도 한&nbsp;절씩</h2>
+    <p class="lead">하루 한 절이면 기록이 이어지고, 주마다 하루는 쉬어도 끊기지 않습니다. 홈 화면 위젯에서는 앱을 열지 않아도 새 말씀을 만납니다.</p>
+  </div>
+  <div class="strip" id="strip" tabindex="0" role="region" aria-label="앱 화면 사진, 옆으로 넘겨 보기">
+    <figure><figcaption><b>읽기 플랜 8가지</b>요한복음 21일부터 성경 1년 통독까지</figcaption><button type="button" data-zoom><img src="assets/discover.webp" width="780" height="1695" loading="lazy" decoding="async" alt="발견 화면. 고민별 말씀 열네 가지와 읽기 플랜 목록이 있다"></button></figure>
+    <figure><figcaption><b>큰 글씨 모드</b>본문은 크게, 대비는 높게</figcaption><button type="button" data-zoom><img src="assets/large.webp" width="780" height="1695" loading="lazy" decoding="async" alt="큰 글씨 모드의 성경 화면. 본문과 단추가 크게 보인다"></button></figure>
+    <figure><figcaption><b>말씀 카드</b>마음에 남은 구절을 이미지로</figcaption><button type="button" data-zoom><img src="assets/share.webp" width="780" height="1695" loading="lazy" decoding="async" alt="말씀 카드 화면. 남색 바탕에 금색 글씨로 요한복음 3장 16절이 적혀 있다"></button></figure>
+  </div>
+  <div class="wrap stripnav only-js"><button type="button" id="prev" aria-label="이전 화면">‹</button><span id="where" aria-live="polite">1 / 3</span><button type="button" id="after" aria-label="다음 화면">›</button></div>
+  <p class="wrap small">화면은 스토어에 공개된 1.1.0입니다. <a href="#krv">개역한글 본문 안내</a></p>
+</section>
+
+<section class="cta" id="get">
+  <div class="wrap">
+    <i class="bar" aria-hidden="true"></i>
+    <h2>오늘, 한 절부터</h2>
+    <p>무료이고 광고가 없습니다. 좋아요, 노트, 읽은 기록은 내 휴대폰 안에만 저장됩니다.</p>
+    <ul class="stores"><li class="ios"><a href="https://apps.apple.com/kr/app/id6845929422">App Store에서 받기</a></li><li class="play"><a href="https://play.google.com/store/apps/details?id=com.kurios.hanjeol">Google Play에서 받기</a></li></ul>
+    <div class="qr"><svg viewBox="-3 -3 31 31" width="132" height="132" role="img" aria-label="hanjeol.com으로 가는 QR 코드" shape-rendering="crispEdges"><path fill="#FFFDF8" d="M-3-3h31v31h-31z"/><path fill="#0E1A2B" d="M0 0h1v1h-1zM1 0h1v1h-1zM2 0h1v1h-1zM3 0h1v1h-1zM4 0h1v1h-1zM5 0h1v1h-1zM6 0h1v1h-1zM8 0h1v1h-1zM9 0h1v1h-1zM14 0h1v1h-1zM18 0h1v1h-1zM19 0h1v1h-1zM20 0h1v1h-1zM21 0h1v1h-1zM22 0h1v1h-1zM23 0h1v1h-1zM24 0h1v1h-1zM0 1h1v1h-1zM6 1h1v1h-1zM12 1h1v1h-1zM13 1h1v1h-1zM14 1h1v1h-1zM16 1h1v1h-1zM18 1h1v1h-1zM24 1h1v1h-1zM0 2h1v1h-1zM2 2h1v1h-1zM3 2h1v1h-1zM4 2h1v1h-1zM6 2h1v1h-1zM8 2h1v1h-1zM9 2h1v1h-1zM11 2h1v1h-1zM12 2h1v1h-1zM13 2h1v1h-1zM16 2h1v1h-1zM18 2h1v1h-1zM20 2h1v1h-1zM21 2h1v1h-1zM22 2h1v1h-1zM24 2h1v1h-1zM0 3h1v1h-1zM2 3h1v1h-1zM3 3h1v1h-1zM4 3h1v1h-1zM6 3h1v1h-1zM9 3h1v1h-1zM13 3h1v1h-1zM14 3h1v1h-1zM18 3h1v1h-1zM20 3h1v1h-1zM21 3h1v1h-1zM22 3h1v1h-1zM24 3h1v1h-1zM0 4h1v1h-1zM2 4h1v1h-1zM3 4h1v1h-1zM4 4h1v1h-1zM6 4h1v1h-1zM9 4h1v1h-1zM10 4h1v1h-1zM11 4h1v1h-1zM14 4h1v1h-1zM18 4h1v1h-1zM20 4h1v1h-1zM21 4h1v1h-1zM22 4h1v1h-1zM24 4h1v1h-1zM0 5h1v1h-1zM6 5h1v1h-1zM8 5h1v1h-1zM9 5h1v1h-1zM10 5h1v1h-1zM11 5h1v1h-1zM12 5h1v1h-1zM14 5h1v1h-1zM18 5h1v1h-1zM24 5h1v1h-1zM0 6h1v1h-1zM1 6h1v1h-1zM2 6h1v1h-1zM3 6h1v1h-1zM4 6h1v1h-1zM5 6h1v1h-1zM6 6h1v1h-1zM8 6h1v1h-1zM10 6h1v1h-1zM12 6h1v1h-1zM14 6h1v1h-1zM16 6h1v1h-1zM18 6h1v1h-1zM19 6h1v1h-1zM20 6h1v1h-1zM21 6h1v1h-1zM22 6h1v1h-1zM23 6h1v1h-1zM24 6h1v1h-1zM9 7h1v1h-1zM14 7h1v1h-1zM15 7h1v1h-1zM16 7h1v1h-1zM0 8h1v1h-1zM2 8h1v1h-1zM6 8h1v1h-1zM7 8h1v1h-1zM10 8h1v1h-1zM12 8h1v1h-1zM14 8h1v1h-1zM16 8h1v1h-1zM19 8h1v1h-1zM22 8h1v1h-1zM24 8h1v1h-1zM1 9h1v1h-1zM3 9h1v1h-1zM5 9h1v1h-1zM8 9h1v1h-1zM9 9h1v1h-1zM11 9h1v1h-1zM13 9h1v1h-1zM15 9h1v1h-1zM18 9h1v1h-1zM19 9h1v1h-1zM21 9h1v1h-1zM23 9h1v1h-1zM24 9h1v1h-1zM5 10h1v1h-1zM6 10h1v1h-1zM8 10h1v1h-1zM11 10h1v1h-1zM12 10h1v1h-1zM15 10h1v1h-1zM16 10h1v1h-1zM17 10h1v1h-1zM18 10h1v1h-1zM19 10h1v1h-1zM20 10h1v1h-1zM21 10h1v1h-1zM22 10h1v1h-1zM24 10h1v1h-1zM3 11h1v1h-1zM4 11h1v1h-1zM5 11h1v1h-1zM7 11h1v1h-1zM11 11h1v1h-1zM14 11h1v1h-1zM16 11h1v1h-1zM17 11h1v1h-1zM20 11h1v1h-1zM21 11h1v1h-1zM2 12h1v1h-1zM5 12h1v1h-1zM6 12h1v1h-1zM7 12h1v1h-1zM8 12h1v1h-1zM10 12h1v1h-1zM11 12h1v1h-1zM14 12h1v1h-1zM16 12h1v1h-1zM18 12h1v1h-1zM19 12h1v1h-1zM24 12h1v1h-1zM3 13h1v1h-1zM9 13h1v1h-1zM15 13h1v1h-1zM16 13h1v1h-1zM18 13h1v1h-1zM19 13h1v1h-1zM23 13h1v1h-1zM24 13h1v1h-1zM0 14h1v1h-1zM1 14h1v1h-1zM3 14h1v1h-1zM4 14h1v1h-1zM6 14h1v1h-1zM7 14h1v1h-1zM9 14h1v1h-1zM10 14h1v1h-1zM11 14h1v1h-1zM14 14h1v1h-1zM15 14h1v1h-1zM21 14h1v1h-1zM22 14h1v1h-1zM24 14h1v1h-1zM2 15h1v1h-1zM4 15h1v1h-1zM7 15h1v1h-1zM14 15h1v1h-1zM15 15h1v1h-1zM16 15h1v1h-1zM18 15h1v1h-1zM19 15h1v1h-1zM20 15h1v1h-1zM21 15h1v1h-1zM0 16h1v1h-1zM1 16h1v1h-1zM6 16h1v1h-1zM8 16h1v1h-1zM11 16h1v1h-1zM12 16h1v1h-1zM16 16h1v1h-1zM17 16h1v1h-1zM18 16h1v1h-1zM19 16h1v1h-1zM20 16h1v1h-1zM23 16h1v1h-1zM8 17h1v1h-1zM10 17h1v1h-1zM12 17h1v1h-1zM16 17h1v1h-1zM20 17h1v1h-1zM24 17h1v1h-1zM0 18h1v1h-1zM1 18h1v1h-1zM2 18h1v1h-1zM3 18h1v1h-1zM4 18h1v1h-1zM5 18h1v1h-1zM6 18h1v1h-1zM8 18h1v1h-1zM9 18h1v1h-1zM10 18h1v1h-1zM12 18h1v1h-1zM16 18h1v1h-1zM18 18h1v1h-1zM20 18h1v1h-1zM24 18h1v1h-1zM0 19h1v1h-1zM6 19h1v1h-1zM9 19h1v1h-1zM10 19h1v1h-1zM11 19h1v1h-1zM12 19h1v1h-1zM14 19h1v1h-1zM15 19h1v1h-1zM16 19h1v1h-1zM20 19h1v1h-1zM0 20h1v1h-1zM2 20h1v1h-1zM3 20h1v1h-1zM4 20h1v1h-1zM6 20h1v1h-1zM9 20h1v1h-1zM12 20h1v1h-1zM15 20h1v1h-1zM16 20h1v1h-1zM17 20h1v1h-1zM18 20h1v1h-1zM19 20h1v1h-1zM20 20h1v1h-1zM23 20h1v1h-1zM0 21h1v1h-1zM2 21h1v1h-1zM3 21h1v1h-1zM4 21h1v1h-1zM6 21h1v1h-1zM15 21h1v1h-1zM17 21h1v1h-1zM20 21h1v1h-1zM22 21h1v1h-1zM23 21h1v1h-1zM0 22h1v1h-1zM2 22h1v1h-1zM3 22h1v1h-1zM4 22h1v1h-1zM6 22h1v1h-1zM8 22h1v1h-1zM9 22h1v1h-1zM10 22h1v1h-1zM11 22h1v1h-1zM12 22h1v1h-1zM13 22h1v1h-1zM16 22h1v1h-1zM17 22h1v1h-1zM19 22h1v1h-1zM20 22h1v1h-1zM21 22h1v1h-1zM23 22h1v1h-1zM24 22h1v1h-1zM0 23h1v1h-1zM6 23h1v1h-1zM9 23h1v1h-1zM10 23h1v1h-1zM12 23h1v1h-1zM14 23h1v1h-1zM16 23h1v1h-1zM18 23h1v1h-1zM19 23h1v1h-1zM20 23h1v1h-1zM0 24h1v1h-1zM1 24h1v1h-1zM2 24h1v1h-1zM3 24h1v1h-1zM4 24h1v1h-1zM5 24h1v1h-1zM6 24h1v1h-1zM8 24h1v1h-1zM10 24h1v1h-1zM11 24h1v1h-1zM16 24h1v1h-1zM17 24h1v1h-1zM21 24h1v1h-1zM24 24h1v1h-1z"/></svg><p>휴대폰 카메라로 찍으면<br>이 자리에서 받을 수 있어요.</p></div>
+  </div>
 </section>
 
 <section class="support wrap" id="faq">
@@ -179,6 +200,7 @@
   <div class="qa">
     <details><summary>무료인가요?</summary><p>네. 지금 스토어에 있는 한절은 모든 기능을 무료로 쓸 수 있고 광고가 없습니다. 유료 구독은 준비하고 있으며, 시작하면 아래 프리미엄 안내가 적용됩니다. 무료 체험과 말씀 듣기도 다음 버전부터 쓸 수 있습니다.</p></details>
     <details><summary>어떤 기기에서 쓸 수 있나요?</summary><p>iOS 16.4 이상 iPhone과 Android 휴대폰에서 쓸 수 있습니다. 앱 화면은 한국어와 영어를 지원합니다.</p></details>
+    <details id="krv"><summary>개역한글 본문은 어디에서 왔나요?</summary><p>개역한글 본문은 공개된 두 디지털본(위키문헌, eBible.org)을 대조해 만든 임시본입니다. 일부 표기·띄어쓰기가 1961년 인쇄본과 다를 수 있으며, 확정본으로 교체할 예정입니다. 오류를 발견하시면 알려 주세요.</p></details>
     <details><summary>어떤 역본이 들어 있나요?</summary><p>개역한글(1961), World English Bible, King James Version입니다. 개역한글 본문은 공개된 디지털본을 대조해 만든 판으로, 일부 표기·띄어쓰기가 1961년 인쇄본과 다를 수 있습니다. 오류를 알려 주시면 고칩니다.</p></details>
     <details><summary>기록이 사라졌어요.</summary><p>읽기 기록과 노트는 기기 안에만 저장됩니다. 앱을 지웠다 다시 깔면 기록이 없어지며, 기기 백업에서 복원한 경우에만 돌아옵니다.</p></details>
     <details><summary>알림이 오지 않아요.</summary><p>앱 설정에서 “아침 한 절 알림”을 켜고, 기기 설정 → 알림 → 한절에서 알림이 허용되어 있는지 확인해 주세요. 말씀 알림은 아침과 그날 읽지 않은 경우 저녁 9시에 옵니다. 체험 종료 알림은 별도로 선택할 수 있습니다.</p></details>
@@ -188,8 +210,17 @@
   </div>
 </section>
 
-<section class="support wrap" id="premium">
-<h2>한절 프리미엄 이용 안내</h2>
+<section class="support wrap" id="contact">
+<h2>문의</h2>
+<p>오류 신고·문의: <a href="mailto:kjessie003@gmail.com">kjessie003@gmail.com</a><br>
+오류를 알려 주실 때 책·장·절과 역본을 함께 적어 주시면 빨리 고칠 수 있어요.</p>
+
+<p><a href="privacy.html">개인정보 처리방침</a></p>
+</section>
+
+<section class="support wrap extra" aria-label="추가 안내">
+  <div class="qa">
+    <details id="premium" class="fold"><summary>한절 프리미엄 이용 안내</summary>
 <p class="note">지금 스토어에 있는 버전(1.1.0)은 모든 기능이 무료이고 구독이 없습니다. 아래는 구독을 시작한 뒤에 적용되는 안내입니다.</p>
 <p>결제 전에 먼저 써 보세요. 나 → 설정 → 한절 프리미엄에서 ‘요한복음 3:16 · 먼저 체험하기’를 누르면 이 한 절로 반복 듣기, 암송, 문맥과 원어, 묵상, 주간 회고를 살펴볼 수 있어요. 인터넷이나 구독 정보 전송 동의가 필요하지 않습니다. 미리보기를 닫으면 연습 내용이 사라집니다. 연간 구독의 7일 체험은 시작되지 않습니다.</p>
 <p>한절 1.2부터 구독을 제공하는 스토어에 적용됩니다. 읽기, 기본 낭독, 노트, 기존 읽기 플랜과 위젯은 무료입니다. 프리미엄에서는 녹음된 한 절을 다섯 번 반복하거나 ‘15분 묵상’으로 수록 구간을 반복할 수 있습니다. 묵상은 한 구간을 읽고 5초씩 쉽니다. 재생 중 화면은 켜져 있고, 말씀 도구를 벗어나거나 화면을 잠그면 멈춥니다. 문맥과 원어 용례 비교, 암송 복습, 묵상 질문과 주간 회고도 구독에 포함됩니다. 원어 용례는 자료가 있는 절에서만 표시됩니다.</p>
@@ -203,25 +234,13 @@
     <details><summary>구독이 끝나면 내 기록은 어떻게 되나요?</summary><p>이 기기에 저장한 노트와 암송 구절은 계속 볼 수 있습니다. 반복 낭독, 빈칸 복습과 주간 회고 같은 프리미엄 기능은 이용 기간이 끝나면 잠깁니다.</p></details>
 </div>
 <p>운영자 김봉현(Kurios) · <a href="mailto:kjessie003@gmail.com">구독 문의</a> · <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Apple 표준 이용약관</a></p>
-</section>
-
-<section class="support wrap" id="account">
-<h2>계정과 온라인 기능</h2>
+    </details>
+    <details id="account" class="fold"><summary>계정과 온라인 기능</summary>
 <p>로그인 기능이 있는 버전부터는 원하면 Apple·카카오·Google로 로그인해 기록을 여러 기기에서 이어 쓸 수 있습니다. 로그인하지 않아도 읽기와 노트는 그대로 쓸 수 있습니다. 지금 스토어에 있는 앱에는 아직 이 기능이 없습니다. Google에서는 계정 번호, 이메일, 이름, 프로필 사진 주소만 받아 로그인과 본인 확인에 씁니다.</p>
 <p><a href="privacy-server.html">계정·온라인 기능 처리방침</a> · <a href="terms.html">이용약관</a> · <a href="delete-account.html">계정 삭제</a></p>
-</section>
-
-<section class="support wrap" id="contact">
-<h2>문의</h2>
-<p>오류 신고·문의: <a href="mailto:kjessie003@gmail.com">kjessie003@gmail.com</a><br>
-오류를 알려 주실 때 책·장·절과 역본을 함께 적어 주시면 빨리 고칠 수 있어요.</p>
-
-<p><a href="privacy.html">개인정보 처리방침</a></p>
-</section>
-
-<section class="support wrap" id="en" lang="en">
-  <details class="english"><summary>English</summary>
-  <p class="note">The version in the stores now (1.1.0) is free and has no subscription, audio narration or sign-in. The notes below apply once those features are released.</p>
+    </details>
+    <details id="en" class="fold" lang="en"><summary>English</summary>
+      <p class="note">The version in the stores now (1.1.0) is free and has no subscription, audio narration or sign-in. The notes below apply once those features are released.</p>
 <h2>Premium subscriptions</h2>
 <p>Open Me → Settings → HANJEOL Premium and choose “John 3:16 · Preview” to explore repetition, memory, context, reflection and weekly review for this verse. The preview works offline without a purchase or billing consent. Practice entries disappear when you close the preview. It does not start the annual plan’s seven-day trial.</p>
 <p>In version 1.2, Premium lets you repeat a recorded verse five times or loop a passage for up to 15 minutes with a five-second pause between readings. The screen stays on during playback. Leaving Study or locking your device stops playback. Premium also includes contextual study, memory practice, reflection prompts and a weekly review. Word comparisons depend on available source material. Reading, basic audio, notes, existing plans and widgets remain free.</p>
@@ -239,15 +258,14 @@
 <p>HANJEOL shows one Bible verse per screen. No ads, no account, works offline. Translations: Korean Revised Version (1961), World English Bible, King James Version.</p>
 <p>Questions or text errors: <a href="mailto:kjessie003@gmail.com">kjessie003@gmail.com</a>. Please include the book, chapter, verse and translation.</p>
 <p><a href="privacy.html">Privacy policy</a></p>
-  </details>
+    </details>
+  </div>
 </section>
 </main>
 
 <footer>
-  <div class="wrap" id="get">
-    <i class="bar" aria-hidden="true"></i>
-    <h2>오늘, 한 절부터</h2>
-    <ul class="stores"><li class="ios"><a href="https://apps.apple.com/kr/app/id6845929422">App Store에서 받기</a></li><li class="play"><a href="https://play.google.com/store/apps/details?id=com.kurios.hanjeol">Google Play에서 받기</a></li></ul>
+  <div class="wrap">
+    <p class="about">한절은 넘기기만 하면 성경을 읽는 앱입니다. 광고와 가입 없이, 인터넷 없이 읽을 수 있어요.</p>
     <nav aria-label="안내 문서">
       <a href="privacy.html">개인정보 처리방침</a>
       <a href="privacy-server.html">온라인 기능 처리방침</a>
@@ -259,6 +277,13 @@
     <p class="fine">운영자 김봉현(Kurios). 성경 본문은 개역한글(1961, 저작재산권 보호기간 만료), World English Bible과 King James Version(퍼블릭 도메인)입니다. App Store는 Apple Inc.의, Google Play는 Google LLC의 상표입니다.</p>
   </div>
 </footer>
+
+<dialog id="reader" aria-labelledby="readertitle">
+  <form method="dialog"><h2 id="readertitle">시편 23편</h2><button aria-label="닫기">닫기</button></form>
+  <ol></ol>
+  <p class="from">개역한글</p>
+</dialog>
+<dialog id="zoom" aria-label="앱 화면 크게 보기"><form method="dialog"><button>닫기</button></form><img alt=""></dialog>
 <script type="module" src="assets/landing.js"></script>
 </body>
 </html>
